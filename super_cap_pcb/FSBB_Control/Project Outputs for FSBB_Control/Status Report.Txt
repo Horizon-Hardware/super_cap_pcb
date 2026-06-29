@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [FSBB_Control.PrjPcb]
+   Generated File[CONTROL.TXT]
+   Generated File[CONTROL.LDP]
+   Generated File[CONTROL.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 19:51:33 On 2025/3/17
